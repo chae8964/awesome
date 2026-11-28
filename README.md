@@ -1,0 +1,2 @@
+# awesome
+for some scripts
